@@ -110,7 +110,7 @@ TOUTES_LES_QUESTIONS.push(
         options: ["Nouabalé-Ndoki", "Conkouati-Douli", "Virunga", "Serengeti"],
         correct: 0,
         explication: "Le parc national de Nouabalé-Ndoki fait partie du site Sangha Trinational, inscrit au patrimoine mondial de l'UNESCO.",
-        image: "parc.png",
+        image: "parc.jpg",
         pictos: ["🌳", "🏖️", "🌋", "🦁"]
     },
     {
