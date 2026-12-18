@@ -137,7 +137,7 @@ TOUTES_LES_QUESTIONS.push(
         options: ["Le Congo-Océan", "Le Transgabonais", "Le Transsibérien", "L'Orient-Express"],
         correct: 0,
         explication: "Le chemin de fer Congo-Océan (CFCO), construit entre 1921 et 1934, relie la capitale au grand port de Pointe-Noire.",
-        image: "chemindefer.jpg",
+        image: "chemindefer (1).jpg",
         pictos: ["🚆", "🚂", "🚄", "🚃"]
     },
     {
@@ -217,7 +217,7 @@ TOUTES_LES_QUESTIONS.push(
         options: ["L'océan Atlantique", "L'océan Indien", "L'océan Pacifique", "La mer Rouge"],
         correct: 0,
         explication: "Le Congo a environ 170 km de côte sur l'océan Atlantique, autour de Pointe-Noire.",
-        image: "ocean.jpg",
+        image: "chemindefer (1).jpg",
         pictos: ["🌊", "🏝️", "🚢", "🔴"]
     },
     {
@@ -393,8 +393,8 @@ TOUTES_LES_QUESTIONS.push(
       explication: "Deux grands éléphants tiennent le bouclier. L'éléphant est notre animal symbole !", image: "devise.jpg", pictos: ["🐘🐘", "🦁🦁", "🦍🦍", "🐆🐆"] },
     { niveau: 2, question: "Quel animal rouge se dresse au centre du bouclier des armoiries du Congo ?", options: ["Un lion", "Un éléphant", "Un léopard", "Un gorille"], correct: 0,
       explication: "Un lion rouge se dresse sur le bouclier. Les éléphants, eux, se tiennent de chaque côté pour le soutenir.", image: "devise.jpg", pictos: ["🦁", "🐘", "🐆", "🦍"] },
-    { niveau: 2, question: "Que tient le lion sur les armoiries du Congo-Brazzaville ?", options: ["Un flambeau (ou une torche) allumé", "Une épée", "Une lance", "Un livre"], correct: 0,
-      explication: "Sur les armoiries du Congo-Brazzaville, le lion tient un flambeau (ou une torche) allumé.", image: "devise.jpg", pictos: ["🔥", "⚔️", "🔱", "📖"] },
+    { niveau: 2, question: "Que tient le lion sur les armoiries du Congo ?", options: ["Une torche", "Une épée", "Une lance", "Un livre"], correct: 0,
+      explication: "Le lion tient une torche enflammée, au centre des armoiries.", image: "devise.jpg", pictos: ["🔥", "⚔️", "🔱", "📖"] },
     { niveau: 3, question: "Comment est le bouclier des armoiries du Congo ?", options: ["Doré, avec une bande verte ondulée", "Bleu, avec une étoile", "Rouge, avec une croix", "Vert, avec un croissant"], correct: 0,
       explication: "Le fond du bouclier est doré, traversé au milieu par une bande verte en forme de vague.", image: "devise.jpg" },
     { niveau: 3, question: "En quelle année les armoiries au lion et aux deux éléphants sont-elles revenues, après un emblème plus simple ?", options: ["1991", "1979", "1997", "2002"], correct: 0,
